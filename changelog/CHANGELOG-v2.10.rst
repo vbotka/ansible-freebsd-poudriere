@@ -18,7 +18,8 @@ Major Changes
 
 Minor Changes
 -------------
-Docs. Update example links.
+* Docs. Update example links.
+* Update ansible-lint configuration.
 
 Bugfixes
 --------
