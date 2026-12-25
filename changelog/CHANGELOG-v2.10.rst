@@ -18,6 +18,7 @@ Major Changes
 
 Minor Changes
 -------------
+Docs. Update example links.
 
 Bugfixes
 --------

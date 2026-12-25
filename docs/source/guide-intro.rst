@@ -94,6 +94,6 @@ The term ``package lists`` is used both for the variables and the resulting file
 .. _poudriere: https://man.freebsd.org/cgi/man.cgi?query=poudriere-bulk
 .. _pkg: https://man.freebsd.org/cgi/man.cgi?query=pkg-upgrade
 
-.. _Build packages: https://ansible-collection-freebsd.readthedocs.io/en/latest/examples/390/example.html
-.. _Configure Apache server: https://ansible-collection-freebsd.readthedocs.io/en/latest/examples/423/example.html
-.. _Configure package repository: https://ansible-collection-freebsd.readthedocs.io/en/latest/examples/321/example.html
+.. _Build packages: https://ansible-collection-freebsd.readthedocs.io/en/latest/user-guide/examples/390/example.html
+.. _Configure Apache server: https://ansible-collection-freebsd.readthedocs.io/en/latest/user-guide/examples/423/example.html
+.. _Configure package repository: https://ansible-collection-freebsd.readthedocs.io/en/latest/user-guide/examples/321/example.html
